@@ -1,0 +1,9 @@
+<main-menu>
+    <menu name="Students Management">
+        <menu-item name="Students List">
+            <properties>
+                <property name="table-meta" value="students" />
+            </properties>
+        </menu-item>
+    </menu>
+</main-menu>

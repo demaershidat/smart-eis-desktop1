@@ -1,0 +1,14 @@
+<tables>
+
+    <table name='students' icon-image='students.png'>
+        <id-field name='id' type='4' max-length='10'
+                  visible='false' enabled='false'
+                  default-value='(NEXT VALUE FOR PUBLIC.SYSTEM_SEQUENCE_STUDENTS)' />
+
+        <field name='name' max-length='100' required='true' />
+        <field name='gender' max-length='10' required='false' />
+        <field name='major' max-length='100' required='false' />
+        <field name='email' max-length='100' required='false' />
+        <field name='phone' max-length='20' required='false' />
+    </table>
+</tables>
